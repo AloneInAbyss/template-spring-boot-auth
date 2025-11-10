@@ -44,3 +44,21 @@ The project consists in the following REST endpoints:
 ### 🔒 **GET** /auth/logout
 
 ---
+
+## Running the project
+
+You will need Docker installed to run MongoDB and Redis alongside the project.
+
+> Before starting, copy the `.env.example` file in this project's root folder to another file named `.env` and change the values accordingly.
+
+First, start the containers using:
+
+`docker compose up`
+
+Then run the project using:
+
+`./mvnw clean spring-boot:run`
+
+You can see if the app is running accessing:
+
+[localhost:8080/health](localhost:8080/health)
